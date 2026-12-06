@@ -1,5 +1,11 @@
 {
   "name": "crisp-lean",
-  "version": "1.0.0",
-  "description": "Two output-discipline skills: crisp-mode (cuts verbosity and token use without dropping safety warnings) and lean-dev (minimal YAGNI code changes that keep validation, auth and error handling). Includes a UserPromptSubmit hook that makes crisp-mode's trigger phrases fire reliably instead of relying on the model choosing to load the skill."
+  "version": "1.0.1",
+  "description": "Two output-discipline skills: crisp-mode (cuts verbosity and token use without dropping safety warnings) and lean-dev (minimal YAGNI code changes that keep validation, auth and error handling). Includes a UserPromptSubmit hook that makes crisp-mode's trigger phrases fire reliably instead of relying on the model choosing to load the skill.",
+  "author": {
+    "name": "Bobby Rajagopal",
+    "url": "https://github.com/bobbyaqlaar"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/bobbyaqlaar/crisp-lean-pack"
 }

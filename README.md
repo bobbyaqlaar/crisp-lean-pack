@@ -52,3 +52,7 @@ The prompt text the hook receives has harness content prepended, so a trigger ph
 ## Editing
 
 `crisp-mode`'s trigger list lives in two places that must stay in step: the `description:` line of `skills/crisp-mode/SKILL.md`, which is what the model matches on before the skill loads, and `TRIGGERS` in `hooks/crisp-mode-trigger.py`. Phrases listed only in the skill body do not trigger anything.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
