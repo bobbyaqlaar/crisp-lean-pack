@@ -1,0 +1,13 @@
+{
+  "name": "crisp-lean-pack",
+  "owner": {
+    "name": "crisp-lean-pack"
+  },
+  "plugins": [
+    {
+      "name": "crisp-lean",
+      "source": "./plugins/crisp-lean",
+      "description": "crisp-mode + lean-dev skills, with a hook that makes crisp-mode's triggers deterministic."
+    }
+  ]
+}

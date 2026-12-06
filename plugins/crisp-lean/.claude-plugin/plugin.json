@@ -1,0 +1,5 @@
+{
+  "name": "crisp-lean",
+  "version": "1.0.0",
+  "description": "Two output-discipline skills: crisp-mode (cuts verbosity and token use without dropping safety warnings) and lean-dev (minimal YAGNI code changes that keep validation, auth and error handling). Includes a UserPromptSubmit hook that makes crisp-mode's trigger phrases fire reliably instead of relying on the model choosing to load the skill."
+}

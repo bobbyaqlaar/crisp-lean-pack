@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+._*
+
+# build output
+*.tar.gz
+
+# backups written by install.sh
+settings.json.bak-crisp-lean
